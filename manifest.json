@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "EdgeRunner Infinite Theme",
+  "version": "1.0",
+  "theme": {
+    "images": {
+      "theme_frame": "The-EdgeRunner-Infinite.jpg"
+    },
+    "colors": {
+      "frame": "#000000",
+      "tab_background_text": "#00ffcc",
+      "toolbar": "rgba(0, 0, 0, 0.7)",
+      "toolbar_text": "#ffffff",
+      "toolbar_field": "#1a1a1a",
+      "toolbar_field_text": "#00ffcc",
+      "tab_line": "#ff00ff"
+    }
+  }
+}
