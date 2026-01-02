@@ -1,19 +1,27 @@
 {
   "manifest_version": 2,
-  "name": "EdgeRunner Infinite Theme",
+  "name": "EdgeRunner Infinite",
   "version": "1.0",
+  "description": "A cyberpunk theme inspired by neon hex and the infinity's glow.",
+  "author": "The Infinity's",
   "theme": {
     "images": {
-      "theme_frame": "The-EdgeRunner-Infinite.jpg"
+      "theme_frame": "images/The-EdgeRunner-Infinite.jpg"
     },
     "colors": {
       "frame": "#000000",
-      "tab_background_text": "#00ffcc",
-      "toolbar": "rgba(0, 0, 0, 0.7)",
+      "tab_background_text": "#ffffff",
+      "tab_line": "#0ff",
+      "tab_selected": "rgba(255, 255, 255, 0.15)",
+      "toolbar": "rgba(0, 0, 0, 0.6)",
       "toolbar_text": "#ffffff",
-      "toolbar_field": "#1a1a1a",
-      "toolbar_field_text": "#00ffcc",
-      "tab_line": "#ff00ff"
+      "toolbar_field": "#111111",
+      "toolbar_field_text": "#0ff",
+      "toolbar_field_border": "#f0f",
+      "sidebar": "#000000",
+      "sidebar_text": "#0ff",
+      "sidebar_highlight": "#f0f",
+      "sidebar_highlight_text": "#ffffff"
     }
   }
 }

@@ -1,0 +1,69 @@
+/* --- EdgeRunner Infinite Advanced Styling --- */
+
+:root {
+  --neon-red: #f00;
+  --neon-yellow: #ff0;
+  --neon-green: #0f0;
+  --neon-cyan: #0ff;
+  --neon-blue: #00f;
+  --neon-magenta: #f0f;
+
+  /* 6色グラデーションの定義 */
+  --edge-gradient: linear-gradient(90deg, 
+    var(--neon-red), var(--neon-yellow), var(--neon-green), 
+    var(--neon-cyan), var(--neon-blue), var(--neon-magenta)
+  );
+  
+  --edge-gradient-v: linear-gradient(180deg, 
+    var(--neon-red), var(--neon-yellow), var(--neon-green), 
+    var(--neon-cyan), var(--neon-blue), var(--neon-magenta)
+  );
+}
+
+/* 1. タブバー上部の虹色ライン */
+#TabsToolbar {
+  border-top: 2px solid transparent !important;
+  border-image: var(--edge-gradient) 1 !important;
+}
+
+/* 2. フォルダペイン（左側サイドバー）の境界線をグラデーションに */
+#folderPane, .sidebar-footer {
+  border-right: 1px solid transparent !important;
+  border-image: var(--edge-gradient-v) 1 !important;
+}
+
+/* 3. フォルダ名のホバー・選択エフェクト */
+#folderTree li.selected > .container,
+#folderTree li > .container:hover {
+  background: rgba(0, 255, 255, 0.1) !important;
+  outline: 1px solid var(--neon-cyan) !important;
+  box-shadow: 0 0 8px var(--neon-cyan) !important;
+}
+
+/* 4. メール一覧（スレッドツリー）の未読メールをネオンに */
+#threadTree tr.unread {
+  color: var(--neon-green) !important;
+  text-shadow: 0 0 3px var(--neon-green);
+  font-weight: bold !important;
+}
+
+/* 5. 送信・作成ボタンのボーダーをグラデーション化 */
+.button-primary, #button-appmenu, #compose-button {
+  appearance: none !important;
+  background-color: rgba(0, 0, 0, 0.8) !important;
+  border: 1.5px solid transparent !important;
+  border-image: var(--edge-gradient) 1 !important;
+  color: #fff !important;
+  transition: filter 0.2s;
+}
+
+.button-primary:hover, #button-appmenu:hover {
+  filter: brightness(1.3) drop-shadow(0 0 5px var(--neon-magenta));
+}
+
+/* 6. スプリッター（境界線）を細く光らせる */
+#threadPane-folderPane-splitter {
+  border-left: 1px solid var(--neon-magenta) !important;
+  width: 1px !important;
+}
+
